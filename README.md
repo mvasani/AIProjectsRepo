@@ -2,7 +2,7 @@
 
 **VibeTrack** is an event-planning website that helps organizers run events more smoothly and see how they perform. Its product direction combines event setup, attendee management, check-in, and post-event insights and event email marketing to past attendees in one place.
 
-Built by **Chingu Voyage 63 — Tier 2 — Team 22**.
+Built by **Chingu Voyage 63 - Tier 2 - Team 22**.
 
 **Website Link:** [https://vibetrack-events.netlify.app/](https://vibetrack-events.netlify.app/)
 
@@ -12,6 +12,57 @@ Built by **Chingu Voyage 63 — Tier 2 — Team 22**.
 ## Project Overview
 
 Event organizers need to coordinate various aspects of the event to ensure its success. They also need to gauge event success by reviewing data such as the number of people who attended the event, their demographics, and how the event performed against expectations among others. **VibeTrack** makes these details easier to track, review, and act on. Also, the app automatically sends emails to local past attendees that attended any event at a geographic location if there are new events booked at the location.
+
+## Core Functions
+
+Login Page
+
+<p align="center">
+  <img src="docs/images/LoginPage.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Guest Dashboard
+
+<p align="center">
+  <img src="docs/images/GuestDashboard.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Concerts Page
+
+<p align="center">
+  <img src="docs/images/ConcertsScreen.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Calendar Page
+
+<p align="center">
+  <img src="docs/images/CalendarScreen.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Attendees Page
+
+<p align="center">
+  <img src="docs/images/AttendeesScreen.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Check-In Summary Page
+
+<p align="center">
+  <img src="docs/images/CheckInSummaryScreen.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Analytics Page
+
+<p align="center">
+  <img src="docs/images/AnalyticsScreen.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Event History Page
+
+<p align="center">
+  <img src="docs/images/EventHistoryScreen.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
 
 ### Product Goals
 
