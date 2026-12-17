@@ -17,17 +17,27 @@ Event organizers need to coordinate various aspects of the event to ensure its s
 
 Login Page
 
+Login Page with a catchy text and quick explanation of what the app is about.  Also, a button "See what it does" to show the main features quickly before the user decides to log in.
 <p align="center">
   <img src="docs/images/LoginPage.png" alt="VibeTrack Login Page" width="620" />
 </p>
 
-Guest Dashboard
+How it works:
+
+Short Explanation of each of the features available in the App
+<p align="center">
+  <img src="docs/images/SeeWhatItDoesScreen.png" alt="VibeTrack Features at a glance" width="620" />
+</p>
+
+Guest Dashboard 
+A Centralized location to quickly see concerts created, attendee information and some analytics metrics
 
 <p align="center">
   <img src="docs/images/GuestDashboard.png" alt="VibeTrack Login Page" width="620" />
 </p>
 
 Concerts Page
+List of upcoming concerts created by the user with ability to update existings ones and create new concerts.  Also, ability to check  details for other concerts on the website 
 
 <p align="center">
   <img src="docs/images/ConcertsScreen.png" alt="VibeTrack Login Page" width="620" />
@@ -35,29 +45,53 @@ Concerts Page
 
 Calendar Page
 
+Review list of upcoming concerts in a Calendar format for better scheduling and planning
+
 <p align="center">
   <img src="docs/images/CalendarScreen.png" alt="VibeTrack Login Page" width="620" />
 </p>
 
 Attendees Page
+View, Edit and Add attendee information as well as up the "checked-in" status for attendees. The screen also gives a current snapshot of the number attendees and checked-in attendees. The page also allows for sending out AI-generated promotional email to attendees about the event that they have registered for using the AI Sparkle icon marked on the screen. 
 
 <p align="center">
   <img src="docs/images/AttendeesScreen.png" alt="VibeTrack Login Page" width="620" />
 </p>
 
+The Promotional Copy screen comes up with a pre-populated email and allows users to edit the generated text or ask for AI to regenerate a new version of it before sending it out.
+
+<p align="center">
+  <img src="docs/images/PromotionalCopyScreen.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
+Sample Promotional email
+
+<p align="center">
+  <img src="docs/images/PromotionalEmail.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
 Check-In Summary Page
 
+This screen shows the list of concerts for the user and allows user to drill into the actual check-in information by clicking on the "View Check-in Summary" buttons.
 <p align="center">
   <img src="docs/images/CheckInSummaryScreen.png" alt="VibeTrack Login Page" width="620" />
 </p>
 
+<p align="center">
+  <img src="docs/images/CheckInSummaryScreen2.png" alt="VibeTrack Login Page" width="620" />
+</p>
+
 Analytics Page
+
+Shows event statistics and also generates post-event analytics when the "AI Post-Event Report" button is clicked
 
 <p align="center">
   <img src="docs/images/AnalyticsScreen.png" alt="VibeTrack Login Page" width="620" />
 </p>
 
 Event History Page
+
+Shows history information for events in the past 30 days
 
 <p align="center">
   <img src="docs/images/EventHistoryScreen.png" alt="VibeTrack Login Page" width="620" />
@@ -148,6 +182,7 @@ flowchart LR
 V63-tier2-team-22/
 │
 ├── docs/
+|   ├── images/  
 │   └── Team and Sprint documentation
 │
 ├── vite-project/
